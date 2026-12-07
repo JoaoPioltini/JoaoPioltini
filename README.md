@@ -53,43 +53,6 @@ transforming complex problems into meaningful products.
   </tr>
 </table>
 
-### Reef — Reference Library
-
-A native macOS and iOS application that combines creative reference
-management, intelligent discovery and cross-device synchronization.
-
-- Layered architecture with MVVM and protocol-oriented programming.
-- On-device AI, semantic search and intelligent tag suggestions.
-- Native AppKit integrations and file management.
-- More than 100 automated tests across unit, integration and UI testing.
-- Continuous integration with GitHub Actions.
-- 15 target audience interviews and 12 high-fidelity usability tests.
-- Reached #2 in Utilities and #4 overall among paid Mac App Store
-  applications on November 20, 2026.
-
-### Colhe+ — Agricultural Purchasing Platform
-
-A full-stack platform designed to consolidate agricultural orders
-for small producers.
-
-- Frontend development with React and JavaScript.
-- REST API development with Java and Spring Boot.
-- Authentication and access control.
-- PostgreSQL persistence and layered architecture.
-- Automated testing and continuous integration.
-- Docker and AWS infrastructure.
-
-### Naco — Accessible Cooking
-
-An iOS application designed to make cooking more accessible
-for people with intellectual disabilities.
-
-- Accessible interface development.
-- Voice interaction and audio descriptions.
-- User research and collaboration with designers.
-- Published on the App Store.
-
----
 
 ## Technical Expertise
 
