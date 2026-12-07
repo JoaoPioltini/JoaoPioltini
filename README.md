@@ -23,42 +23,38 @@ transforming complex problems into meaningful products.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/joaopioltini)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:joaopioltini22@gmail.com)
 
----
+---Ajustei os três logos para a mesma largura e removi os caracteres de escape. Cole no README:
 
+```html
 ## Featured Projects
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <img src="https://github.com/user-attachments/assets/6e85c0b4-7f56-4b1f-bbd7-9cdad8a27ab0" width="100" alt="Reef Logo"/>
       <h3>Reef</h3>
-      <b>Software Engineering & AI</b>
+      <b>Software Engineering &amp; AI</b>
       <p>Intelligent reference management for creative professionals.</p>
       <p>Swift · AppKit · Core ML · CloudKit</p>
       <a href="https://apps.apple.com/br/app/reef-reference-library/id6800039120">App Store</a>
-      <!-- Add Reef showcase repository link -->
     </td>
-    <td align="center" width="33%">
-      
-      <img width="1024" height="1024" alt="0F674821-6C36-42F7-9D9A-280124945F17" src="https://github.com/user-attachments/assets/94289421-23ed-472a-9746-07b3b32f4318" />
-
+    <td align="center" valign="top" width="33%">
+      <img src="https://github.com/user-attachments/assets/94289421-23ed-472a-9746-07b3b32f4318" width="100" alt="Colhe+ Logo"/>
       <h3>Colhe+</h3>
       <b>Full-Stack Engineering</b>
       <p>A platform for collaborative agricultural purchasing.</p>
       <p>React · Spring Boot · PostgreSQL · AWS</p>
-      <!-- Add Colhe+ repository link -->
     </td>
-    <td align="center" width="33%">
-<img width="1024" height="1024" alt="F93E18E3-CAAD-498E-AA62-FC889195BFA8" src="https://github.com/user-attachments/assets/8bea85b6-e626-42f6-a191-23811c591a05" />
-
+    <td align="center" valign="top" width="33%">
+      <img src="https://github.com/user-attachments/assets/8bea85b6-e626-42f6-a191-23811c591a05" width="100" alt="Naco Logo"/>
       <h3>Naco</h3>
-      <b>Accessibility & Mobile</b>
+      <b>Accessibility &amp; Mobile</b>
       <p>Accessible cooking experiences through voice interaction and audio descriptions.</p>
       <p>Swift · SwiftUI · Accessibility</p>
-      <!-- Add Naco repository link -->
     </td>
   </tr>
 </table>
+```
 
 ### Reef — Reference Library
 
