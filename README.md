@@ -39,7 +39,9 @@ transforming complex problems into meaningful products.
       <!-- Add Reef showcase repository link -->
     </td>
     <td align="center" width="33%">
-      <!-- Add Colhe+ logo here -->
+      
+      <img width="1024" height="1024" alt="0F674821-6C36-42F7-9D9A-280124945F17" src="https://github.com/user-attachments/assets/94289421-23ed-472a-9746-07b3b32f4318" />
+
       <h3>Colhe+</h3>
       <b>Full-Stack Engineering</b>
       <p>A platform for collaborative agricultural purchasing.</p>
@@ -47,7 +49,8 @@ transforming complex problems into meaningful products.
       <!-- Add Colhe+ repository link -->
     </td>
     <td align="center" width="33%">
-      <!-- Add Naco logo here -->
+<img width="1024" height="1024" alt="F93E18E3-CAAD-498E-AA62-FC889195BFA8" src="https://github.com/user-attachments/assets/8bea85b6-e626-42f6-a191-23811c591a05" />
+
       <h3>Naco</h3>
       <b>Accessibility & Mobile</b>
       <p>Accessible cooking experiences through voice interaction and audio descriptions.</p>
