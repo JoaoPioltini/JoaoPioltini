@@ -95,7 +95,6 @@ transforming complex problems into meaningful products.
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Core ML](https://img.shields.io/badge/Core_ML-000000?style=flat&logo=apple&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-412991?style=flat)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white)
 
 - Retrieval-Augmented Generation (RAG)
 - Document ingestion, chunking and indexing
