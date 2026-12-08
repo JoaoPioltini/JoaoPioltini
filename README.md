@@ -36,7 +36,7 @@ transforming complex problems into meaningful products.
       <p>Swift · AppKit · Core ML · CloudKit</p>
       <a href="https://apps.apple.com/br/app/reef-reference-library/id6800039120">App Store</a>
     </td>
-    <td align="center" valign="top" width="33%">
+      <td align="center" valign="top" width="33%">
       <img src="https://github.com/user-attachments/assets/94289421-23ed-472a-9746-07b3b32f4318" width="100" alt="Colhe+ Logo"/>
       <h3>Colhe+</h3>
       <b>Full-Stack Engineering</b>
@@ -49,6 +49,7 @@ transforming complex problems into meaningful products.
       <b>Accessibility &amp; Mobile</b>
       <p>Accessible cooking experiences through voice interaction and audio descriptions.</p>
       <p>Swift · SwiftUI · Accessibility</p>
+      <a href="https://apps.apple.com/br/app/naco-receitas-passo-a-passo/id6754407622">App Store</a>
     </td>
   </tr>
 </table>
